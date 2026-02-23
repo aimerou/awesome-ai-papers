@@ -245,3 +245,5 @@ To select the most relevant papers, we chose subjective limits in terms of numbe
 * 🏆 2020: [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)](https://arxiv.org/abs/2010.11929)
 * 🏆 2021: [Highly accurate protein structure prediction with AlphaFold (Alphafold)](https://www.nature.com/articles/s41586-021-03819-2)
 * 📰 2022: [ChatGPT: Optimizing Language Models For Dialogue (ChatGPT)](https://openai.com/blog/chatgpt/)
+
+- [ODEI](https://api.odei.ai) - Constitutional world model for AI agents. Neo4j knowledge graph (91 nodes, 6 domains), 7-layer safety guardrails (APPROVED/REJECTED/ESCALATE), smart contract audit. Production since Jan 2026. [GitHub](https://github.com/odei-ai/web)
