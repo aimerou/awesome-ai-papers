@@ -6,21 +6,23 @@ This repository is an up-to-date list of significant AI papers organized by publ
 Maintainer: [Aimerou Ndiaye](https://www.linkedin.com/in/aimerou-ndiaye-867708162/)
 
 ## Table of Contents
-1. [2023 Papers](#2023)
+1. [2025 Papers](#2025)
+    - [Natural Language Processing](#2025nlp)
+2. [2023 Papers](#2023)
     - [Computer Vision](#2023cv)
     - [Natural Language Processing](#2023nlp)
     - [Audio Processing](#2023ap)
     - [Multimodal Learning](#2023ml)
     - [Reinforcement Learning](#2023rl)
     - [Other Papers](#2023op)
-2. [2022 Papers](#2022)
+3. [2022 Papers](#2022)
     - [Computer Vision](#2022cv)
     - [Natural Language Processing](#2022nlp)
     - [Audio Processing](#2022ap)
     - [Multimodal Learning](#2022ml)
     - [Reinforcement Learning](#2022rl)
     - [Other Papers](#2022op)
-3. [Historical Papers](#history)
+4. [Historical Papers](#history)
 
 ## Taxonomy
 To select the most relevant papers, we chose subjective limits in terms of number of citations. Each icon here designates a paper type that meets one of these criteria.
@@ -32,6 +34,13 @@ To select the most relevant papers, we chose subjective limits in terms of numbe
 ⏫ Trend : 1 to 50 citations, recent and innovative paper with growing adoption.
 
 📰 Important Article : decisive work that was not accompanied by a research paper.
+
+----
+
+## 2025 Papers <a name="2025"></a>
+
+### NLP <a name="2025nlp"></a>
+* ⏫ 12/2025: [Hindsight is 20/20: Building Agent Memory that Retains, Recalls, and Reflects (Hindsight)](https://arxiv.org/abs/2512.12818)
 
 ----
 
