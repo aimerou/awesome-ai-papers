@@ -209,6 +209,9 @@ To select the most relevant papers, we chose subjective limits in terms of numbe
 
 
 ## Historical Papers <a name="history"></a>
+
+- [NeurIPS'25] Quantization Error Propagation: Revisiting Layer-Wise Post-Training Quantization — ([Paper](https://openreview.net/forum?id=a3l3K9khbL)) ([Code](https://github.com/FujitsuResearch/OneCompression))
+- [arXiv'26] OneComp: One-Line Revolution for Generative AI Model Compression — ([Paper](https://arxiv.org/abs/2603.28845)) ([Code](https://github.com/FujitsuResearch/OneCompression))
 * 🏆 1958: [Perceptron: A probabilistic model for information storage and organization in the brain (Perceptron)](https://psycnet.apa.org/record/1959-09865-001)
 * 🏆 1986: [Learning representations by back-propagating errors (Backpropagation)](https://www.nature.com/articles/323533a0)
 * 🏆 1986: [Induction of decision trees (CART)](https://link.springer.com/article/10.1007/BF00116251)
