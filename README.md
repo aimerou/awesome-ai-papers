@@ -245,3 +245,7 @@ To select the most relevant papers, we chose subjective limits in terms of numbe
 * 🏆 2020: [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT)](https://arxiv.org/abs/2010.11929)
 * 🏆 2021: [Highly accurate protein structure prediction with AlphaFold (Alphafold)](https://www.nature.com/articles/s41586-021-03819-2)
 * 📰 2022: [ChatGPT: Optimizing Language Models For Dialogue (ChatGPT)](https://openai.com/blog/chatgpt/)
+
+## Directories
+
+- [OpenRuna](https://www.openruna.com/hubs/llm-evals) — Searchable catalog of AI benchmarks, datasets, and LLM evaluations with graph links to tools.
